@@ -14,7 +14,7 @@ This embedded board has a Bluetooth microcontroller, USB interface, acceleromete
 * [![watch badge](https://img.shields.io/github/watchers/carlosperate/awesome-microbit.svg?label=Watch\&style=social)](https://github.com/carlosperate/awesome-microbit/watchers) "Watch" this GitHub repository to get notifications on every new entry.
 * [![Bluesky Follow](https://img.shields.io/badge/\(Bluesky\)-@awesomemicrobit-8A2BE2?style=social\&logo=bluesky)](https://bsky.app/profile/awesomemicrobit.bsky.social) Follow [@awesomemicrobit.bsky.social](https://bsky.app/profile/awesomemicrobit.bsky.social) on Bluesky. 📣
 
-Inspired by the [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 543,967 | 🐛 103 | 📅 2026-09-02,
+Inspired by the [Awesome lists](https://github.com/sindresorhus/awesome) ⭐ 544,425 | 🐛 103 | 📅 2026-09-02,
 specialised collections of resources around a theme and organised by categories.
 
 Contributions are welcome! Not sure how to submit a contribution? Have a look at our [guide](contributing.md#adding-something-to-an-awesome-list).
@@ -401,7 +401,7 @@ These languages do not program the micro:bit directly, but can be used to create
 
 * [OpenHaystack](https://github.com/seemoo-lab/openhaystack) ⭐ 14,291 | 🐛 146 | 🌐 Swift | 📅 2026-08-17 - Framework for tracking personal Bluetooth devices via Apple's massive Find My network. Build your own 'AirTags' with a micro:bit.
 * [BtleJack](https://github.com/virtualabs/btlejack) ⭐ 2,126 | 🐛 28 | 🌐 Python | 📅 2024-08-04 - Based on the micro:bit, it provides everything you need to sniff, jam and hijack Bluetooth Low Energy devices.
-* [Mirage](https://github.com/RCayre/mirage) ⭐ 324 | 🐛 21 | 🌐 Python | 📅 2025-04-13 - A powerful and modular framework dedicated to the security analysis of wireless communications.
+* [Mirage](https://github.com/RCayre/mirage) ⭐ 323 | 🐛 21 | 🌐 Python | 📅 2025-04-13 - A powerful and modular framework dedicated to the security analysis of wireless communications.
 * [Radiobit, a BBC micro:Bit RF firmware](https://github.com/virtualabs/radiobit) ⭐ 152 | 🐛 8 | 🌐 C | 📅 2022-10-27 - Custom MicroPython & tools allowing security researchers to sniff, receive and send data over Nordic's ShockBurst protocol, Bluetooth Smart Link Layer, and more.
 * [OpenBeacon](https://github.com/meriac/openbeacon-ng) ⭐ 138 | 🐛 2 | 🌐 C | 📅 2020-12-20 - Provides Active 2.4 GHz RFID Realtime Proximity and Position Tracking using the nRF51822 BLE chip, with micro:bit specific instructions.
 
@@ -419,9 +419,9 @@ The USB Interface Chip is the microcontroller placed close to the battery connec
 
 ## 🔩 Hardware
 
-* [micro:bit V1 Reference Design](https://github.com/microbit-foundation/microbit-reference-design) ⭐ 244 | 🐛 10 | 🌐 Scheme | 📅 2021-03-29 - Hardware design files for a board 100% binary compatible with the micro:bit. Created to help make your own micro:bit derived designs.
+* [micro:bit V1 Reference Design](https://github.com/microbit-foundation/microbit-reference-design) ⭐ 245 | 🐛 10 | 🌐 Scheme | 📅 2021-03-29 - Hardware design files for a board 100% binary compatible with the micro:bit. Created to help make your own micro:bit derived designs.
 * [micro:bit V1 Hardware Design](https://github.com/bbcmicrobit/hardware) ⭐ 157 | 🐛 1 | 📅 2021-03-19 - Schematics and bill of materials for the BBC micro:bit.
-* [micro:bit V2 Hardware Design](https://github.com/microbit-foundation/microbit-v2-hardware) ⭐ 98 | 🐛 2 | 📅 2022-08-18 - Schematics and bill of materials for the BBC micro:bit V2.
+* [micro:bit V2 Hardware Design](https://github.com/microbit-foundation/microbit-v2-hardware) ⭐ 99 | 🐛 2 | 📅 2022-08-18 - Schematics and bill of materials for the BBC micro:bit V2.
 * [Kicad micro:bit Edge Connector Socket](https://github.com/anthonykirby/kicad_microbit_connector) ⭐ 18 | 🐛 0 | 📅 2021-11-09 - KiCad component library and footprint library for a micro:bit edge-connector socket.
 * [Sumo Robot](https://github.com/hansj66/micro-bot) ⭐ 13 | 🐛 3 | 🌐 C | 📅 2022-09-27 - Firmware and hardware design files for the TimeExpander.com micro:bit robot with 2 motor bridges, 3 time of flight sensors, 4 reflective object sensors, and a GPIO expander.
 * [micro:bit Kicad Edge Connector Socket](https://github.com/JordanElectronics/kicad-microbit-edge-connector) ⭐ 11 | 🐛 1 | 📅 2018-05-28 - BBC micro:bit Edge Connector component library and PCB footprint for Kicad.
