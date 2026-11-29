@@ -77,8 +77,8 @@
                 "id": 319152885,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T04:05:38Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-29T15:08:54Z",
+                "open_issues": 6,
                 "owner": "microbit-more",
                 "repo": "mbit-more-v2",
                 "stars": 41,
@@ -2640,10 +2640,10 @@
                 "language": "C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T05:22:50Z",
-                "open_issues": 98,
+                "open_issues": 99,
                 "owner": "apache",
                 "repo": "mynewt-core",
-                "stars": 895,
+                "stars": 896,
                 "topics": [
                   "mynewt"
                 ]
@@ -2877,7 +2877,7 @@
                 "open_issues": 220,
                 "owner": "tock",
                 "repo": "tock",
-                "stars": 6517,
+                "stars": 6518,
                 "topics": [
                   "arm",
                   "cortex-m",
@@ -3530,7 +3530,7 @@
             "open_issues": 146,
             "owner": "seemoo-lab",
             "repo": "openhaystack",
-            "stars": 14291,
+            "stars": 14299,
             "topics": [
               "airtag",
               "apple",
@@ -3582,7 +3582,7 @@
             "open_issues": 21,
             "owner": "RCayre",
             "repo": "mirage",
-            "stars": 323,
+            "stars": 324,
             "topics": []
           },
           "first_seen": "2026-08-29T01:43:15.300Z"
@@ -3651,7 +3651,7 @@
             "open_issues": 141,
             "owner": "ARMmbed",
             "repo": "DAPLink",
-            "stars": 2855,
+            "stars": 2857,
             "topics": [
               "arm",
               "cmsis-dap",
@@ -4724,7 +4724,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T23:36:39.561Z",
+    "last_updated": "2026-11-29T23:58:47.597Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of BBC micro:bit resources.",
