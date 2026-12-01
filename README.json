@@ -1134,7 +1134,7 @@
                 "id": 393065215,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-04T08:23:46Z",
+                "last_commit": "2026-11-30T14:33:59Z",
                 "open_issues": 12,
                 "owner": "microbit-foundation",
                 "repo": "micropython-microbit-stubs",
@@ -2639,8 +2639,8 @@
                 "id": 45165993,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T05:22:50Z",
-                "open_issues": 99,
+                "last_commit": "2026-12-01T05:29:40Z",
+                "open_issues": 100,
                 "owner": "apache",
                 "repo": "mynewt-core",
                 "stars": 896,
@@ -2666,7 +2666,7 @@
                 "open_issues": 36,
                 "owner": "ChibiOS",
                 "repo": "ChibiOS-Contrib",
-                "stars": 155,
+                "stars": 156,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:43:15.300Z"
@@ -2873,11 +2873,11 @@
                 "id": 36428094,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T03:53:53Z",
-                "open_issues": 220,
+                "last_commit": "2026-12-01T00:58:19Z",
+                "open_issues": 227,
                 "owner": "tock",
                 "repo": "tock",
-                "stars": 6518,
+                "stars": 6520,
                 "topics": [
                   "arm",
                   "cortex-m",
@@ -2970,7 +2970,7 @@
             "open_issues": 43,
             "owner": "kekyo",
             "repo": "IL2C",
-            "stars": 449,
+            "stars": 450,
             "topics": [
               "aot",
               "arduino",
@@ -3530,7 +3530,7 @@
             "open_issues": 146,
             "owner": "seemoo-lab",
             "repo": "openhaystack",
-            "stars": 14299,
+            "stars": 14305,
             "topics": [
               "airtag",
               "apple",
@@ -3651,7 +3651,7 @@
             "open_issues": 141,
             "owner": "ARMmbed",
             "repo": "DAPLink",
-            "stars": 2857,
+            "stars": 2858,
             "topics": [
               "arm",
               "cmsis-dap",
@@ -3678,8 +3678,8 @@
             "id": 97221346,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-08T17:36:42Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-01T03:44:07Z",
+            "open_issues": 8,
             "owner": "ARMmbed",
             "repo": "dapjs",
             "stars": 135,
@@ -4724,7 +4724,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:58:47.597Z",
+    "last_updated": "2026-12-01T08:29:09.072Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of BBC micro:bit resources.",
@@ -4736,7 +4736,7 @@
       "open_issues": 9,
       "owner": "carlosperate",
       "repo": "awesome-microbit",
-      "stars": 1214,
+      "stars": 1215,
       "topics": [
         "awesome",
         "awesome-list",
