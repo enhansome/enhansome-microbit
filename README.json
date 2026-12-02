@@ -2639,11 +2639,11 @@
                 "id": 45165993,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T05:29:40Z",
-                "open_issues": 100,
+                "last_commit": "2026-12-02T14:36:47Z",
+                "open_issues": 96,
                 "owner": "apache",
                 "repo": "mynewt-core",
-                "stars": 896,
+                "stars": 897,
                 "topics": [
                   "mynewt"
                 ]
@@ -2873,11 +2873,11 @@
                 "id": 36428094,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T00:58:19Z",
-                "open_issues": 227,
+                "last_commit": "2026-12-01T23:13:15Z",
+                "open_issues": 230,
                 "owner": "tock",
                 "repo": "tock",
-                "stars": 6520,
+                "stars": 6521,
                 "topics": [
                   "arm",
                   "cortex-m",
@@ -3303,7 +3303,7 @@
             "open_issues": 3,
             "owner": "carlosperate",
             "repo": "docker-microbit-toolchain",
-            "stars": 18,
+            "stars": 17,
             "topics": [
               "docker",
               "docker-image",
@@ -3530,7 +3530,7 @@
             "open_issues": 146,
             "owner": "seemoo-lab",
             "repo": "openhaystack",
-            "stars": 14305,
+            "stars": 14312,
             "topics": [
               "airtag",
               "apple",
@@ -3582,7 +3582,7 @@
             "open_issues": 21,
             "owner": "RCayre",
             "repo": "mirage",
-            "stars": 324,
+            "stars": 325,
             "topics": []
           },
           "first_seen": "2026-08-29T01:43:15.300Z"
@@ -3651,7 +3651,7 @@
             "open_issues": 141,
             "owner": "ARMmbed",
             "repo": "DAPLink",
-            "stars": 2858,
+            "stars": 2859,
             "topics": [
               "arm",
               "cmsis-dap",
@@ -3678,8 +3678,8 @@
             "id": 97221346,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:44:07Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-01T19:51:10Z",
+            "open_issues": 9,
             "owner": "ARMmbed",
             "repo": "dapjs",
             "stars": 135,
@@ -4724,7 +4724,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:29:09.072Z",
+    "last_updated": "2026-12-02T15:01:58.588Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of BBC micro:bit resources.",
